@@ -26,6 +26,8 @@ p1=Portfolio(connection,ticker2,start,end,weights=weights2)`
 ## Portfolio Risk distribution  
 @share weighted or unweighted configurable.  
 ** The size of the bubble still needs to be determined: in the second img below, this software fails to display the logical result!  
+***
+
 ![](https://cloud.githubusercontent.com/assets/21287572/18038167/409d5308-6d62-11e6-815f-751f3b59f4f2.png)
 ![](https://cloud.githubusercontent.com/assets/21287572/18039250/f70d817e-6d6e-11e6-8ba9-46872ca5e714.png)
 
