@@ -1,3 +1,9 @@
+#LATEST UPDATES:  
+##COLORFUL BUBBLES OF PORTFOLIO VARIANCE DISTRIBUTION.....(2016/08/29 15:20)
+![](https://cloud.githubusercontent.com/assets/21287572/18064240/87345a56-6dfc-11e6-8c20-77c05d4ba066.png)
+
+
+
 #Software Snapshot  
 This page displays the current status of this software design (by image)
 ## Testing Database:  
@@ -30,6 +36,7 @@ p1=Portfolio(connection,ticker2,start,end,weights=weights2)`
 
 ![](https://cloud.githubusercontent.com/assets/21287572/18038167/409d5308-6d62-11e6-815f-751f3b59f4f2.png)
 ![](https://cloud.githubusercontent.com/assets/21287572/18039250/f70d817e-6d6e-11e6-8ba9-46872ca5e714.png)
+![](https://cloud.githubusercontent.com/assets/21287572/18064240/87345a56-6dfc-11e6-8c20-77c05d4ba066.png)
 
 
 
