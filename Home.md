@@ -18,11 +18,13 @@ US cap top 50 stocks'26 years daily data from Yahoo Finance
 ** Stock split still need to be adjusted.   
 ![](https://cloud.githubusercontent.com/assets/21287572/18612349/8a050e96-7d25-11e6-9158-1baa618a13f7.png)``
 ![](https://cloud.githubusercontent.com/assets/21287572/18612356/bccc1950-7d25-11e6-82a1-d2278fa859ba.png)
-![](https://cloud.githubusercontent.com/assets/21287572/18612357/c3bdfb2a-7d25-11e6-85ed-d63499592815.png)
-![](https://cloud.githubusercontent.com/assets/21287572/18612359/c5f245f4-7d25-11e6-867b-a60fb08ea160.png)
 ![](https://cloud.githubusercontent.com/assets/21287572/18612360/c9afdfbc-7d25-11e6-8971-5fa11fb9de41.png)
+![](https://cloud.githubusercontent.com/assets/21287572/18612359/c5f245f4-7d25-11e6-867b-a60fb08ea160.png)
+
 ## Portfolio interface  
-![](https://cloud.githubusercontent.com/assets/21287572/18038163/39be7846-6d62-11e6-8273-8630cc750aa3.png)  
+![](https://cloud.githubusercontent.com/assets/21287572/18612362/d759f2d8-7d25-11e6-901d-b7661b5c3566.png)
+![](https://cloud.githubusercontent.com/assets/21287572/18612365/d75cfb72-7d25-11e6-8315-bb478f813382.png)
+![](https://cloud.githubusercontent.com/assets/21287572/18612363/d75cea1a-7d25-11e6-8c3a-75963173e9dc.png)
 `ticker2=["AAPL","GOOG","MSFT","XOM","BRK-A","AMZN","FB","JNJ","GE","T",
          "WFC","JPM","WMT","VZ","PG","PFE","CVX","KO","V","HD","ORCL",
          "CMCSA","INTC","MRK","DIS","PEP","IBM","PM","CSCO","BAC","UNH",
