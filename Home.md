@@ -15,12 +15,12 @@ US cap top 50 stocks'26 years daily data from Yahoo Finance
 @Latest market information need internet access.  
 @being able track the position of the cursor and display the value.   
 ** Candle Chart need to be rewrite...it is not beautiful and is misleading when time span is large!  
-** Stock split still need to be adjudged.   
-![](http://i67.tinypic.com/rsfw5l.jpg)
-
-![](https://cloud.githubusercontent.com/assets/21287572/18038161/367b5b2c-6d62-11e6-90cf-5c8716f09d61.png)
-![](https://cloud.githubusercontent.com/assets/21287572/18038462/7c85fcd6-6d66-11e6-9e1a-f04e4d931989.png)
-![](https://cloud.githubusercontent.com/assets/21287572/18039073/3e118a40-6d6d-11e6-8b10-ea3c0add231d.png)
+** Stock split still need to be adjusted.   
+![](https://cloud.githubusercontent.com/assets/21287572/18612349/8a050e96-7d25-11e6-9158-1baa618a13f7.png)``
+![](https://cloud.githubusercontent.com/assets/21287572/18612356/bccc1950-7d25-11e6-82a1-d2278fa859ba.png)
+![](https://cloud.githubusercontent.com/assets/21287572/18612357/c3bdfb2a-7d25-11e6-85ed-d63499592815.png)
+![](https://cloud.githubusercontent.com/assets/21287572/18612359/c5f245f4-7d25-11e6-867b-a60fb08ea160.png)
+![](https://cloud.githubusercontent.com/assets/21287572/18612360/c9afdfbc-7d25-11e6-8971-5fa11fb9de41.png)
 ## Portfolio interface  
 ![](https://cloud.githubusercontent.com/assets/21287572/18038163/39be7846-6d62-11e6-8273-8630cc750aa3.png)  
 `ticker2=["AAPL","GOOG","MSFT","XOM","BRK-A","AMZN","FB","JNJ","GE","T",
