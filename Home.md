@@ -16,6 +16,9 @@ US cap top 50 stocks'26 years daily data from Yahoo Finance
 @being able track the position of the cursor and display the value.   
 ** Candle Chart need to be rewrite...it is not beautiful and is misleading when time span is large!  
 ** Stock split still need to be adjudged.   
+![](<a href="http://tinypic.com?ref=rsfw5l" target="_blank"><img src="http://i67.tinypic.com/rsfw5l.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)  
+[IMG]http://i67.tinypic.com/rsfw5l.jpg[/IMG]  
+
 ![](https://cloud.githubusercontent.com/assets/21287572/18038161/367b5b2c-6d62-11e6-90cf-5c8716f09d61.png)
 ![](https://cloud.githubusercontent.com/assets/21287572/18038462/7c85fcd6-6d66-11e6-9e1a-f04e4d931989.png)
 ![](https://cloud.githubusercontent.com/assets/21287572/18039073/3e118a40-6d6d-11e6-8b10-ea3c0add231d.png)
