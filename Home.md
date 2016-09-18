@@ -8,7 +8,6 @@
 #Software Snapshot  
 This page shows the developed features of this application  
 ## Database Module:  
-Programmed 
 Programmed special functions to constructed, update database; to retrieval data, transform data type and extract information for further usage. The current testing database contains US cap top 50 stocks'26 years daily data from Yahoo Finance. 
 ![](https://cloud.githubusercontent.com/assets/21287572/18038162/38a0eaa2-6d62-11e6-9cd1-537b897617aa.png)  
 ## Stock Analysis/visualization interface:  
