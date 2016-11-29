@@ -1,10 +1,10 @@
-#LATEST UPDATES:  
-## ## "Cross-Correlation & SVM, R Neural Network approach" tested, resulted a slight improvement in prediction.(2016/11/10)   
-## ##  From Now on, the active construction of Portfolio Go! will temporarily stop since the trading system infrastructure is almost complete and stable. New stage's work will be focus on testing latest, unexplored, models or ideas as well as developing my model(2016/11/11)   
-## ## Risk Management module updates: parameters sensitivity, industry/market exposure, massive drawdown control added!(2016/11/11)  
-## ## 15 "alpha" stage trading models tested on this application...(2016/10/26)  
-## ## PORTFOLIO STRATEGY EXECUTION ANIMATION FEATURE ADDED.....(2016/09/13)  
-## ## COLORFUL BUBBLES OF PORTFOLIO VARIANCE DISTRIBUTION.....(2016/08/29 15:20)
+### #LATEST UPDATES:  
+### ## ## "Cross-Correlation & SVM, R Neural Network approach" tested, resulted a slight improvement in prediction.(2016/11/10)   
+### ## ##  From Now on, the active construction of Portfolio Go! will temporarily stop since the trading system infrastructure is almost complete and stable. New stage's work will be focus on testing latest, unexplored, models or ideas as well as developing my model(2016/11/11)   
+### ## ## Risk Management module updates: parameters sensitivity, industry/market exposure, massive drawdown control added!(2016/11/11)  
+### ## ## 15 "alpha" stage trading models tested on this application...(2016/10/26)  
+### ## ## PORTFOLIO STRATEGY EXECUTION ANIMATION FEATURE ADDED.....(2016/09/13)  
+### ## ## COLORFUL BUBBLES OF PORTFOLIO VARIANCE DISTRIBUTION.....(2016/08/29 15:20)
 ![](https://cloud.githubusercontent.com/assets/21287572/18064240/87345a56-6dfc-11e6-8c20-77c05d4ba066.png)
 
 
